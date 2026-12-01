@@ -1,6 +1,6 @@
 {
  "created": "2026-08-27",
- "cash": 1381.2296511080422,
+ "cash": 1.3812296511080149,
  "positions": {
   "MU": {
    "shares": 10.674697017962954,
@@ -30,10 +30,6 @@
    "shares": 45.78165619821235,
    "cost_basis": 217.13999938964844
   },
-  "PM": {
-   "shares": 50.70918761166943,
-   "cost_basis": 196.0399932861328
-  },
   "EOG": {
    "shares": 63.94178118532831,
    "cost_basis": 155.47000122070312
@@ -41,12 +37,16 @@
   "UNH": {
    "shares": 28.222239839190873,
    "cost_basis": 336.0799865722656
+  },
+  "UNP": {
+   "shares": 4.611644848876828,
+   "cost_basis": 299.05999755859375
   }
  },
  "spy_units": 129.68486988216122,
- "last_rebalance": "2026-11-23",
- "last_rebalance_week": "2026-W48",
- "total_costs": 361.44559168124545,
+ "last_rebalance": "2026-11-30",
+ "last_rebalance_week": "2026-W49",
+ "total_costs": 362.1355158919739,
  "trades": [
   {
    "date": "2026-08-27",
@@ -623,7 +623,15 @@
    "shares": 28.2222,
    "price": 336.08,
    "reason": "rank 5"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "BUY",
+   "ticker": "UNP",
+   "shares": 4.6116,
+   "price": 299.06,
+   "reason": "rank 8"
   }
  ],
- "last_mark": "2026-11-27"
+ "last_mark": "2026-11-30"
 }
