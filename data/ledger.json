@@ -1,6 +1,6 @@
 {
  "created": "2026-08-27",
- "cash": 1.3812296511080149,
+ "cash": 5681.848161603339,
  "positions": {
   "MU": {
    "shares": 10.674697017962954,
@@ -10,18 +10,6 @@
    "shares": 68.80049049623965,
    "cost_basis": 149.5
   },
-  "AMD": {
-   "shares": 21.670026614650485,
-   "cost_basis": 466.8399963378906
-  },
-  "TXN": {
-   "shares": 33.49591256679197,
-   "cost_basis": 302.0199890136719
-  },
-  "CSCO": {
-   "shares": 102.66391108465183,
-   "cost_basis": 98.6500015258789
-  },
   "XOM": {
    "shares": 61.481182831479096,
    "cost_basis": 164.72999572753906
@@ -30,23 +18,35 @@
    "shares": 45.78165619821235,
    "cost_basis": 217.13999938964844
   },
-  "EOG": {
-   "shares": 63.94178118532831,
-   "cost_basis": 155.47000122070312
-  },
-  "UNH": {
-   "shares": 28.222239839190873,
-   "cost_basis": 336.0799865722656
-  },
   "UNP": {
    "shares": 4.611644848876828,
    "cost_basis": 299.05999755859375
+  },
+  "PM": {
+   "shares": 46.36012425735244,
+   "cost_basis": 188.94000244140625
+  },
+  "KO": {
+   "shares": 90.92051404742509,
+   "cost_basis": 96.33999633789062
+  },
+  "JNJ": {
+   "shares": 32.69486719658052,
+   "cost_basis": 267.9100036621094
+  },
+  "LIN": {
+   "shares": 16.775092770168236,
+   "cost_basis": 522.1599731445312
+  },
+  "MO": {
+   "shares": 110.56907164094996,
+   "cost_basis": 79.22000122070312
   }
  },
  "spy_units": 129.68486988216122,
- "last_rebalance": "2026-11-30",
- "last_rebalance_week": "2026-W49",
- "total_costs": 362.1355158919739,
+ "last_rebalance": "2026-12-07",
+ "last_rebalance_week": "2026-W50",
+ "total_costs": 408.80644935630045,
  "trades": [
   {
    "date": "2026-08-27",
@@ -631,7 +631,87 @@
    "shares": 4.6116,
    "price": 299.06,
    "reason": "rank 8"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "SELL",
+   "ticker": "AMD",
+   "shares": 21.67,
+   "price": 428.69,
+   "reason": "rank 49 > 15"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "SELL",
+   "ticker": "TXN",
+   "shares": 33.4959,
+   "price": 274.31,
+   "reason": "rank 19 > 15"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "SELL",
+   "ticker": "CSCO",
+   "shares": 102.6639,
+   "price": 110.64,
+   "reason": "rank 71 > 15"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "SELL",
+   "ticker": "EOG",
+   "shares": 63.9418,
+   "price": 149.61,
+   "reason": "rank 28 > 15"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "SELL",
+   "ticker": "UNH",
+   "shares": 28.2222,
+   "price": 358.6,
+   "reason": "rank 20 > 15"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "BUY",
+   "ticker": "PM",
+   "shares": 46.3601,
+   "price": 188.94,
+   "reason": "rank 2"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "BUY",
+   "ticker": "KO",
+   "shares": 90.9205,
+   "price": 96.34,
+   "reason": "rank 6"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "BUY",
+   "ticker": "JNJ",
+   "shares": 32.6949,
+   "price": 267.91,
+   "reason": "rank 7"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "BUY",
+   "ticker": "LIN",
+   "shares": 16.7751,
+   "price": 522.16,
+   "reason": "rank 8"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "BUY",
+   "ticker": "MO",
+   "shares": 110.5691,
+   "price": 79.22,
+   "reason": "rank 9"
   }
  ],
- "last_mark": "2026-12-04"
+ "last_mark": "2026-12-07"
 }
