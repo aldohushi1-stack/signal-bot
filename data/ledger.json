@@ -1,6 +1,6 @@
 {
  "created": "2026-08-27",
- "cash": 5681.848161603339,
+ "cash": 7.762930525778756,
  "positions": {
   "MU": {
    "shares": 10.674697017962954,
@@ -18,14 +18,6 @@
    "shares": 45.78165619821235,
    "cost_basis": 217.13999938964844
   },
-  "UNP": {
-   "shares": 4.611644848876828,
-   "cost_basis": 299.05999755859375
-  },
-  "PM": {
-   "shares": 46.36012425735244,
-   "cost_basis": 188.94000244140625
-  },
   "KO": {
    "shares": 90.92051404742509,
    "cost_basis": 96.33999633789062
@@ -41,12 +33,20 @@
   "MO": {
    "shares": 110.56907164094996,
    "cost_basis": 79.22000122070312
+  },
+  "AMD": {
+   "shares": 18.91715509401567,
+   "cost_basis": 409.33990478515625
+  },
+  "EOG": {
+   "shares": 56.3566263619769,
+   "cost_basis": 137.5399932861328
   }
  },
  "spy_units": 129.68486988216122,
- "last_rebalance": "2026-12-07",
- "last_rebalance_week": "2026-W50",
- "total_costs": 408.80644935630045,
+ "last_rebalance": "2026-12-15",
+ "last_rebalance_week": "2026-W51",
+ "total_costs": 421.4744528659049,
  "trades": [
   {
    "date": "2026-08-27",
@@ -711,7 +711,39 @@
    "shares": 110.5691,
    "price": 79.22,
    "reason": "rank 9"
+  },
+  {
+   "date": "2026-12-15",
+   "side": "SELL",
+   "ticker": "UNP",
+   "shares": 4.6116,
+   "price": 282.68,
+   "reason": "rank 17 > 15"
+  },
+  {
+   "date": "2026-12-15",
+   "side": "SELL",
+   "ticker": "PM",
+   "shares": 46.3601,
+   "price": 183.99,
+   "reason": "rank 16 > 15"
+  },
+  {
+   "date": "2026-12-15",
+   "side": "BUY",
+   "ticker": "AMD",
+   "shares": 18.9172,
+   "price": 409.34,
+   "reason": "rank 2"
+  },
+  {
+   "date": "2026-12-15",
+   "side": "BUY",
+   "ticker": "EOG",
+   "shares": 56.3566,
+   "price": 137.54,
+   "reason": "rank 5"
   }
  ],
- "last_mark": "2026-12-11"
+ "last_mark": "2026-12-15"
 }
