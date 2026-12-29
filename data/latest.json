@@ -1,328 +1,377 @@
 {
- "as_of": "2026-12-24",
- "generated_utc": "2026-12-26T01:57:12+00:00",
+ "as_of": "2026-12-28",
+ "generated_utc": "2026-12-29T04:05:19+00:00",
  "universe_size": 97,
  "dropped_tickers": [
-  "CRM",
+  "DHR",
   "FI",
   "MMC"
  ],
  "portfolio": {
-  "equity": 88850.51,
-  "cash": 563.73,
-  "spy_equity": 95996.63,
+  "equity": 89299.8,
+  "cash": 803.77,
+  "spy_equity": 95782.65,
   "start_cash": 100000.0,
   "created": "2026-08-27",
-  "total_costs": 430.56,
+  "total_costs": 457.48,
   "positions": [
    {
-    "ticker": "AMD",
-    "shares": 18.9172,
-    "cost_basis": 409.34,
-    "price": 481.1,
-    "value": 9101.04,
-    "rank": 48
+    "ticker": "ABBV",
+    "shares": 30.4453,
+    "cost_basis": 293.21,
+    "price": 293.21,
+    "value": 8926.85,
+    "rank": 8
+   },
+   {
+    "ticker": "AMGN",
+    "shares": 18.8001,
+    "cost_basis": 474.83,
+    "price": 474.83,
+    "value": 8926.85,
+    "rank": 7
+   },
+   {
+    "ticker": "COST",
+    "shares": 8.4769,
+    "cost_basis": 1053.08,
+    "price": 1053.08,
+    "value": 8926.85,
+    "rank": 6
    },
    {
     "ticker": "CVX",
     "shares": 45.7817,
     "cost_basis": 217.14,
-    "price": 209.73,
-    "value": 9601.79,
-    "rank": 4
+    "price": 213.21,
+    "value": 9761.11,
+    "rank": 3
    },
    {
     "ticker": "EOG",
     "shares": 56.3566,
     "cost_basis": 137.54,
-    "price": 147.72,
-    "value": 8325.0,
-    "rank": 8
+    "price": 148.39,
+    "value": 8362.76,
+    "rank": 5
    },
    {
     "ticker": "GILD",
     "shares": 56.5163,
     "cost_basis": 155.66,
-    "price": 163.33,
-    "value": 9230.8,
+    "price": 165.6,
+    "value": 9359.1,
     "rank": 2
    },
    {
     "ticker": "JNJ",
     "shares": 32.6949,
     "cost_basis": 267.91,
-    "price": 257.76,
-    "value": 8427.43,
-    "rank": 3
+    "price": 259.13,
+    "value": 8472.22,
+    "rank": 4
    },
    {
     "ticker": "KO",
     "shares": 90.9205,
     "cost_basis": 96.34,
-    "price": 94.07,
-    "value": 8552.89,
+    "price": 94.86,
+    "value": 8624.72,
     "rank": 1
    },
    {
     "ticker": "LIN",
     "shares": 16.7751,
     "cost_basis": 522.16,
-    "price": 508.25,
-    "value": 8525.94,
-    "rank": 13
+    "price": 510.27,
+    "value": 8559.83,
+    "rank": 11
    },
    {
     "ticker": "MO",
     "shares": 110.5691,
     "cost_basis": 79.22,
-    "price": 77.42,
-    "value": 8560.26,
-    "rank": 19
-   },
-   {
-    "ticker": "MU",
-    "shares": 10.6747,
-    "cost_basis": 935.39,
-    "price": 760.19,
-    "value": 8114.8,
-    "rank": 22
-   },
-   {
-    "ticker": "XOM",
-    "shares": 61.4812,
-    "cost_basis": 164.73,
-    "price": 160.16,
-    "value": 9846.83,
-    "rank": 12
+    "price": 77.56,
+    "value": 8575.74,
+    "rank": 14
    }
   ]
  },
- "trades_today": [],
+ "trades_today": [
+  {
+   "date": "2026-12-28",
+   "side": "SELL",
+   "ticker": "MU",
+   "shares": 10.6747,
+   "price": 746.26,
+   "reason": "rank 40 > 15"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "SELL",
+   "ticker": "XOM",
+   "shares": 61.4812,
+   "price": 161.4,
+   "reason": "rank 16 > 15"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "SELL",
+   "ticker": "AMD",
+   "shares": 18.9172,
+   "price": 484.13,
+   "reason": "rank 56 > 15"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "BUY",
+   "ticker": "COST",
+   "shares": 8.4769,
+   "price": 1053.08,
+   "reason": "rank 6"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "BUY",
+   "ticker": "AMGN",
+   "shares": 18.8001,
+   "price": 474.83,
+   "reason": "rank 7"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "BUY",
+   "ticker": "ABBV",
+   "shares": 30.4453,
+   "price": 293.21,
+   "reason": "rank 8"
+  }
+ ],
  "rankings": [
   {
    "ticker": "KO",
    "rank": 1,
-   "score": 1.026,
-   "momentum_12_1": 0.4243,
-   "ret_1m": -0.031,
+   "score": 0.999,
+   "momentum_12_1": 0.419,
+   "ret_1m": -0.0226,
    "vol_6m_daily": 0.0123,
-   "price": 94.07
+   "price": 94.86
   },
   {
    "ticker": "GILD",
    "rank": 2,
-   "score": 0.979,
-   "momentum_12_1": 0.4498,
-   "ret_1m": -0.0792,
+   "score": 0.901,
+   "momentum_12_1": 0.4317,
+   "ret_1m": -0.0582,
    "vol_6m_daily": 0.0181,
-   "price": 163.33
-  },
-  {
-   "ticker": "JNJ",
-   "rank": 3,
-   "score": 0.917,
-   "momentum_12_1": 0.3719,
-   "ret_1m": -0.0676,
-   "vol_6m_daily": 0.0151,
-   "price": 257.76
+   "price": 165.6
   },
   {
    "ticker": "CVX",
-   "rank": 4,
-   "score": 0.845,
-   "momentum_12_1": 0.4374,
-   "ret_1m": 0.0048,
+   "rank": 3,
+   "score": 0.865,
+   "momentum_12_1": 0.4528,
+   "ret_1m": 0.0107,
    "vol_6m_daily": 0.0159,
-   "price": 209.73
+   "price": 213.21
+  },
+  {
+   "ticker": "JNJ",
+   "rank": 4,
+   "score": 0.842,
+   "momentum_12_1": 0.3463,
+   "ret_1m": -0.0541,
+   "vol_6m_daily": 0.015,
+   "price": 259.13
+  },
+  {
+   "ticker": "EOG",
+   "rank": 5,
+   "score": 0.776,
+   "momentum_12_1": 0.4733,
+   "ret_1m": 0.0005,
+   "vol_6m_daily": 0.0202,
+   "price": 148.39
   },
   {
    "ticker": "COST",
-   "rank": 5,
-   "score": 0.839,
-   "momentum_12_1": 0.3208,
-   "ret_1m": -0.0365,
-   "vol_6m_daily": 0.0127,
-   "price": 1051.81
-  },
-  {
-   "ticker": "ABBV",
    "rank": 6,
-   "score": 0.828,
-   "momentum_12_1": 0.3518,
-   "ret_1m": -0.0255,
-   "vol_6m_daily": 0.0139,
-   "price": 292.62
+   "score": 0.768,
+   "momentum_12_1": 0.2891,
+   "ret_1m": -0.031,
+   "vol_6m_daily": 0.0127,
+   "price": 1053.08
   },
   {
    "ticker": "AMGN",
    "rank": 7,
-   "score": 0.78,
-   "momentum_12_1": 0.4674,
-   "ret_1m": 0.0053,
+   "score": 0.724,
+   "momentum_12_1": 0.4421,
+   "ret_1m": 0.0119,
    "vol_6m_daily": 0.0194,
-   "price": 476.44
+   "price": 474.83
   },
   {
-   "ticker": "EOG",
+   "ticker": "ABBV",
    "rank": 8,
    "score": 0.722,
-   "momentum_12_1": 0.4545,
-   "ret_1m": 0.0077,
-   "vol_6m_daily": 0.0202,
-   "price": 147.72
+   "momentum_12_1": 0.3193,
+   "ret_1m": -0.0043,
+   "vol_6m_daily": 0.0139,
+   "price": 293.21
   },
   {
    "ticker": "CL",
    "rank": 9,
-   "score": 0.7,
-   "momentum_12_1": 0.2714,
-   "ret_1m": -0.0295,
+   "score": 0.72,
+   "momentum_12_1": 0.2717,
+   "ret_1m": -0.0395,
    "vol_6m_daily": 0.0137,
-   "price": 96.31
-  },
-  {
-   "ticker": "AAPL",
-   "rank": 10,
-   "score": 0.669,
-   "momentum_12_1": 0.3045,
-   "ret_1m": -0.0237,
-   "vol_6m_daily": 0.016,
-   "price": 345.67
-  },
-  {
-   "ticker": "PFE",
-   "rank": 11,
-   "score": 0.668,
-   "momentum_12_1": 0.2205,
-   "ret_1m": -0.0615,
-   "vol_6m_daily": 0.0141,
-   "price": 26.71
-  },
-  {
-   "ticker": "XOM",
-   "rank": 12,
-   "score": 0.663,
-   "momentum_12_1": 0.3601,
-   "ret_1m": 0.0122,
-   "vol_6m_daily": 0.0167,
-   "price": 160.16
-  },
-  {
-   "ticker": "LIN",
-   "rank": 13,
-   "score": 0.639,
-   "momentum_12_1": 0.2278,
-   "ret_1m": -0.0136,
-   "vol_6m_daily": 0.0122,
-   "price": 508.25
-  },
-  {
-   "ticker": "LLY",
-   "rank": 14,
-   "score": 0.636,
-   "momentum_12_1": 0.3214,
-   "ret_1m": -0.041,
-   "vol_6m_daily": 0.0189,
-   "price": 1349.81
-  },
-  {
-   "ticker": "MRK",
-   "rank": 15,
-   "score": 0.621,
-   "momentum_12_1": 0.3756,
-   "ret_1m": -0.0129,
-   "vol_6m_daily": 0.0204,
-   "price": 138.86
-  },
-  {
-   "ticker": "CB",
-   "rank": 16,
-   "score": 0.617,
-   "momentum_12_1": 0.209,
-   "ret_1m": -0.0303,
-   "vol_6m_daily": 0.0129,
-   "price": 362.98
+   "price": 95.72
   },
   {
    "ticker": "UNP",
-   "rank": 17,
-   "score": 0.613,
-   "momentum_12_1": 0.2609,
-   "ret_1m": 0.0022,
+   "rank": 10,
+   "score": 0.698,
+   "momentum_12_1": 0.2886,
+   "ret_1m": -0.0137,
    "vol_6m_daily": 0.0136,
-   "price": 290.1
+   "price": 292.92
+  },
+  {
+   "ticker": "LIN",
+   "rank": 11,
+   "score": 0.697,
+   "momentum_12_1": 0.2468,
+   "ret_1m": -0.0244,
+   "vol_6m_daily": 0.0121,
+   "price": 510.27
+  },
+  {
+   "ticker": "AAPL",
+   "rank": 12,
+   "score": 0.686,
+   "momentum_12_1": 0.3032,
+   "ret_1m": -0.0332,
+   "vol_6m_daily": 0.016,
+   "price": 343.76
+  },
+  {
+   "ticker": "CB",
+   "rank": 13,
+   "score": 0.666,
+   "momentum_12_1": 0.2255,
+   "ret_1m": -0.0413,
+   "vol_6m_daily": 0.0129,
+   "price": 363.79
+  },
+  {
+   "ticker": "MO",
+   "rank": 14,
+   "score": 0.649,
+   "momentum_12_1": 0.3808,
+   "ret_1m": 0.0316,
+   "vol_6m_daily": 0.017,
+   "price": 77.56
+  },
+  {
+   "ticker": "PFE",
+   "rank": 15,
+   "score": 0.648,
+   "momentum_12_1": 0.2132,
+   "ret_1m": -0.0611,
+   "vol_6m_daily": 0.0141,
+   "price": 26.72
+  },
+  {
+   "ticker": "XOM",
+   "rank": 16,
+   "score": 0.647,
+   "momentum_12_1": 0.3611,
+   "ret_1m": 0.021,
+   "vol_6m_daily": 0.0167,
+   "price": 161.4
+  },
+  {
+   "ticker": "DE",
+   "rank": 17,
+   "score": 0.631,
+   "momentum_12_1": 0.387,
+   "ret_1m": -0.0027,
+   "vol_6m_daily": 0.0201,
+   "price": 639.28
   },
   {
    "ticker": "SBUX",
    "rank": 18,
-   "score": 0.607,
-   "momentum_12_1": 0.2992,
-   "ret_1m": 0.0026,
+   "score": 0.619,
+   "momentum_12_1": 0.3048,
+   "ret_1m": 0.0014,
    "vol_6m_daily": 0.0158,
-   "price": 106.66
-  },
-  {
-   "ticker": "MO",
-   "rank": 19,
-   "score": 0.603,
-   "momentum_12_1": 0.3597,
-   "ret_1m": 0.0348,
-   "vol_6m_daily": 0.017,
-   "price": 77.42
+   "price": 107.89
   },
   {
    "ticker": "PG",
-   "rank": 20,
-   "score": 0.579,
-   "momentum_12_1": 0.2395,
-   "ret_1m": 0.0233,
+   "rank": 19,
+   "score": 0.59,
+   "momentum_12_1": 0.2337,
+   "ret_1m": 0.0122,
    "vol_6m_daily": 0.0122,
-   "price": 176.49
+   "price": 175.35
+  },
+  {
+   "ticker": "LLY",
+   "rank": 20,
+   "score": 0.581,
+   "momentum_12_1": 0.3005,
+   "ret_1m": -0.033,
+   "vol_6m_daily": 0.0189,
+   "price": 1346.24
   },
   {
    "ticker": "DUK",
    "rank": 21,
-   "score": 0.559,
-   "momentum_12_1": 0.1605,
-   "ret_1m": -0.0139,
+   "score": 0.572,
+   "momentum_12_1": 0.1619,
+   "ret_1m": -0.0212,
    "vol_6m_daily": 0.011,
-   "price": 129.14
+   "price": 129.1
   },
   {
-   "ticker": "MU",
+   "ticker": "MRK",
    "rank": 22,
-   "score": 0.558,
-   "momentum_12_1": 1.2822,
-   "ret_1m": 0.2071,
-   "vol_6m_daily": 0.0552,
-   "price": 760.19
-  },
-  {
-   "ticker": "WMT",
-   "rank": 23,
-   "score": 0.547,
-   "momentum_12_1": 0.2007,
-   "ret_1m": -0.0556,
-   "vol_6m_daily": 0.0162,
-   "price": 124.71
+   "score": 0.557,
+   "momentum_12_1": 0.3451,
+   "ret_1m": -0.0085,
+   "vol_6m_daily": 0.0204,
+   "price": 138.22
   },
   {
    "ticker": "BRK-B",
-   "rank": 24,
-   "score": 0.527,
-   "momentum_12_1": 0.1532,
-   "ret_1m": 0.0184,
+   "rank": 23,
+   "score": 0.531,
+   "momentum_12_1": 0.1555,
+   "ret_1m": 0.017,
    "vol_6m_daily": 0.0095,
-   "price": 587.84
+   "price": 589.19
+  },
+  {
+   "ticker": "WMT",
+   "rank": 24,
+   "score": 0.522,
+   "momentum_12_1": 0.1897,
+   "ret_1m": -0.0558,
+   "vol_6m_daily": 0.0161,
+   "price": 124.33
   },
   {
    "ticker": "VRTX",
    "rank": 25,
-   "score": 0.513,
-   "momentum_12_1": 0.228,
-   "ret_1m": -0.0683,
-   "vol_6m_daily": 0.0194,
-   "price": 525.41
+   "score": 0.504,
+   "momentum_12_1": 0.2184,
+   "ret_1m": -0.0738,
+   "vol_6m_daily": 0.0193,
+   "price": 522.51
   }
  ],
  "method": "0.5*z(mom 12-1) + 0.3*z(low 6m vol) + 0.2*z(1m reversal); top 10 equal weight, weekly rebalance, 5 bps/side, paper only"

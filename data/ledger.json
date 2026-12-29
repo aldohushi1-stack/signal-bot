@@ -1,15 +1,7 @@
 {
  "created": "2026-08-27",
- "cash": 563.7286178357135,
+ "cash": 803.7705619347216,
  "positions": {
-  "MU": {
-   "shares": 10.674697017962954,
-   "cost_basis": 935.3900146484375
-  },
-  "XOM": {
-   "shares": 61.481182831479096,
-   "cost_basis": 164.72999572753906
-  },
   "CVX": {
    "shares": 45.78165619821235,
    "cost_basis": 217.13999938964844
@@ -30,10 +22,6 @@
    "shares": 110.56907164094996,
    "cost_basis": 79.22000122070312
   },
-  "AMD": {
-   "shares": 18.91715509401567,
-   "cost_basis": 409.33990478515625
-  },
   "EOG": {
    "shares": 56.3566263619769,
    "cost_basis": 137.5399932861328
@@ -41,12 +29,24 @@
   "GILD": {
    "shares": 56.51627220217598,
    "cost_basis": 155.66000366210938
+  },
+  "COST": {
+   "shares": 8.476900411031078,
+   "cost_basis": 1053.0799560546875
+  },
+  "AMGN": {
+   "shares": 18.800105647855855,
+   "cost_basis": 474.8299865722656
+  },
+  "ABBV": {
+   "shares": 30.445258253405147,
+   "cost_basis": 293.2099914550781
   }
  },
  "spy_units": 129.68486988216122,
- "last_rebalance": "2026-12-21",
- "last_rebalance_week": "2026-W52",
- "total_costs": 430.55650030223745,
+ "last_rebalance": "2026-12-28",
+ "last_rebalance_week": "2026-W53",
+ "total_costs": 457.4772418717364,
  "trades": [
   {
    "date": "2026-08-27",
@@ -759,7 +759,55 @@
    "shares": 56.5163,
    "price": 155.66,
    "reason": "rank 6"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "SELL",
+   "ticker": "MU",
+   "shares": 10.6747,
+   "price": 746.26,
+   "reason": "rank 40 > 15"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "SELL",
+   "ticker": "XOM",
+   "shares": 61.4812,
+   "price": 161.4,
+   "reason": "rank 16 > 15"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "SELL",
+   "ticker": "AMD",
+   "shares": 18.9172,
+   "price": 484.13,
+   "reason": "rank 56 > 15"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "BUY",
+   "ticker": "COST",
+   "shares": 8.4769,
+   "price": 1053.08,
+   "reason": "rank 6"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "BUY",
+   "ticker": "AMGN",
+   "shares": 18.8001,
+   "price": 474.83,
+   "reason": "rank 7"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "BUY",
+   "ticker": "ABBV",
+   "shares": 30.4453,
+   "price": 293.21,
+   "reason": "rank 8"
   }
  ],
- "last_mark": "2026-12-24"
+ "last_mark": "2026-12-28"
 }
