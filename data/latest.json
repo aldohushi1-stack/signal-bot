@@ -1,15 +1,16 @@
 {
- "as_of": "2026-12-29",
- "generated_utc": "2026-12-31T02:04:49+00:00",
- "universe_size": 98,
+ "as_of": "2026-12-30",
+ "generated_utc": "2027-01-01T02:20:25+00:00",
+ "universe_size": 97,
  "dropped_tickers": [
   "FI",
-  "MMC"
+  "MMC",
+  "SPGI"
  ],
  "portfolio": {
-  "equity": 89700.24,
+  "equity": 89023.95,
   "cash": 803.77,
-  "spy_equity": 95483.08,
+  "spy_equity": 94619.38,
   "start_cash": 100000.0,
   "created": "2026-08-27",
   "total_costs": 457.48,
@@ -18,310 +19,310 @@
     "ticker": "ABBV",
     "shares": 30.4453,
     "cost_basis": 293.21,
-    "price": 295.04,
-    "value": 8982.57,
+    "price": 291.99,
+    "value": 8889.71,
     "rank": 18
    },
    {
     "ticker": "AMGN",
     "shares": 18.8001,
     "cost_basis": 474.83,
-    "price": 476.59,
-    "value": 8959.94,
-    "rank": 7
+    "price": 472.89,
+    "value": 8890.38,
+    "rank": 14
    },
    {
     "ticker": "COST",
     "shares": 8.4769,
     "cost_basis": 1053.08,
-    "price": 1056.83,
-    "value": 8958.64,
-    "rank": 5
+    "price": 1053.83,
+    "value": 8933.21,
+    "rank": 9
    },
    {
     "ticker": "CVX",
     "shares": 45.7817,
     "cost_basis": 217.14,
-    "price": 215.13,
-    "value": 9849.01,
+    "price": 213.12,
+    "value": 9756.99,
     "rank": 4
    },
    {
     "ticker": "EOG",
     "shares": 56.3566,
     "cost_basis": 137.54,
-    "price": 150.44,
-    "value": 8478.29,
-    "rank": 8
+    "price": 149.46,
+    "value": 8423.06,
+    "rank": 5
    },
    {
     "ticker": "GILD",
     "shares": 56.5163,
     "cost_basis": 155.66,
-    "price": 165.89,
-    "value": 9375.48,
-    "rank": 2
+    "price": 164.59,
+    "value": 9302.01,
+    "rank": 3
    },
    {
     "ticker": "JNJ",
     "shares": 32.6949,
     "cost_basis": 267.91,
-    "price": 259.8,
-    "value": 8494.13,
-    "rank": 3
+    "price": 257.93,
+    "value": 8432.99,
+    "rank": 6
    },
    {
     "ticker": "KO",
     "shares": 90.9205,
     "cost_basis": 96.34,
-    "price": 94.7,
-    "value": 8610.17,
-    "rank": 1
+    "price": 94.11,
+    "value": 8556.53,
+    "rank": 2
    },
    {
     "ticker": "LIN",
     "shares": 16.7751,
     "cost_basis": 522.16,
-    "price": 511.96,
-    "value": 8588.18,
-    "rank": 6
+    "price": 506.27,
+    "value": 8492.73,
+    "rank": 8
    },
    {
     "ticker": "MO",
     "shares": 110.5691,
     "cost_basis": 79.22,
-    "price": 77.78,
-    "value": 8600.06,
-    "rank": 14
+    "price": 77.26,
+    "value": 8542.57,
+    "rank": 19
    }
   ]
  },
  "trades_today": [],
  "rankings": [
   {
-   "ticker": "KO",
+   "ticker": "MU",
    "rank": 1,
-   "score": 0.939,
-   "momentum_12_1": 0.4211,
-   "ret_1m": -0.0223,
+   "score": 0.908,
+   "momentum_12_1": 1.3473,
+   "ret_1m": 0.0114,
+   "vol_6m_daily": 0.0546,
+   "price": 698.22
+  },
+  {
+   "ticker": "KO",
+   "rank": 2,
+   "score": 0.825,
+   "momentum_12_1": 0.394,
+   "ret_1m": -0.0136,
    "vol_6m_daily": 0.0122,
-   "price": 94.7
+   "price": 94.11
   },
   {
    "ticker": "GILD",
-   "rank": 2,
-   "score": 0.864,
-   "momentum_12_1": 0.4449,
-   "ret_1m": -0.0579,
-   "vol_6m_daily": 0.0181,
-   "price": 165.89
-  },
-  {
-   "ticker": "JNJ",
    "rank": 3,
-   "score": 0.812,
-   "momentum_12_1": 0.355,
-   "ret_1m": -0.057,
-   "vol_6m_daily": 0.015,
-   "price": 259.8
+   "score": 0.785,
+   "momentum_12_1": 0.4267,
+   "ret_1m": -0.055,
+   "vol_6m_daily": 0.0181,
+   "price": 164.59
   },
   {
    "ticker": "CVX",
    "rank": 4,
-   "score": 0.811,
-   "momentum_12_1": 0.4678,
-   "ret_1m": 0.0126,
-   "vol_6m_daily": 0.0158,
-   "price": 215.13
-  },
-  {
-   "ticker": "COST",
-   "rank": 5,
-   "score": 0.748,
-   "momentum_12_1": 0.2999,
-   "ret_1m": -0.0373,
-   "vol_6m_daily": 0.0126,
-   "price": 1056.83
-  },
-  {
-   "ticker": "LIN",
-   "rank": 6,
-   "score": 0.707,
-   "momentum_12_1": 0.2662,
-   "ret_1m": -0.0358,
-   "vol_6m_daily": 0.012,
-   "price": 511.96
-  },
-  {
-   "ticker": "AMGN",
-   "rank": 7,
-   "score": 0.695,
-   "momentum_12_1": 0.4615,
+   "score": 0.753,
+   "momentum_12_1": 0.4552,
    "ret_1m": 0.0053,
-   "vol_6m_daily": 0.0194,
-   "price": 476.59
+   "vol_6m_daily": 0.0158,
+   "price": 213.12
   },
   {
    "ticker": "EOG",
-   "rank": 8,
-   "score": 0.688,
-   "momentum_12_1": 0.4824,
-   "ret_1m": 0.0117,
+   "rank": 5,
+   "score": 0.719,
+   "momentum_12_1": 0.4941,
+   "ret_1m": -0.0136,
    "vol_6m_daily": 0.0202,
-   "price": 150.44
+   "price": 149.46
   },
   {
-   "ticker": "CL",
-   "rank": 9,
-   "score": 0.685,
-   "momentum_12_1": 0.2812,
-   "ret_1m": -0.0397,
-   "vol_6m_daily": 0.0137,
-   "price": 95.8
-  },
-  {
-   "ticker": "AAPL",
-   "rank": 10,
-   "score": 0.678,
-   "momentum_12_1": 0.316,
-   "ret_1m": -0.0422,
-   "vol_6m_daily": 0.0158,
-   "price": 343.4
+   "ticker": "JNJ",
+   "rank": 6,
+   "score": 0.716,
+   "momentum_12_1": 0.3331,
+   "ret_1m": -0.0481,
+   "vol_6m_daily": 0.015,
+   "price": 257.93
   },
   {
    "ticker": "DE",
-   "rank": 11,
-   "score": 0.664,
-   "momentum_12_1": 0.4111,
-   "ret_1m": -0.0277,
+   "rank": 7,
+   "score": 0.682,
+   "momentum_12_1": 0.4173,
+   "ret_1m": -0.0475,
    "vol_6m_daily": 0.02,
-   "price": 636.11
+   "price": 627.68
   },
   {
-   "ticker": "MU",
-   "rank": 12,
-   "score": 0.644,
-   "momentum_12_1": 1.2743,
-   "ret_1m": 0.1013,
-   "vol_6m_daily": 0.0553,
-   "price": 712.35
+   "ticker": "LIN",
+   "rank": 8,
+   "score": 0.68,
+   "momentum_12_1": 0.2556,
+   "ret_1m": -0.0425,
+   "vol_6m_daily": 0.0118,
+   "price": 506.27
+  },
+  {
+   "ticker": "COST",
+   "rank": 9,
+   "score": 0.656,
+   "momentum_12_1": 0.2867,
+   "ret_1m": -0.024,
+   "vol_6m_daily": 0.0126,
+   "price": 1053.83
+  },
+  {
+   "ticker": "CL",
+   "rank": 10,
+   "score": 0.642,
+   "momentum_12_1": 0.2683,
+   "ret_1m": -0.0456,
+   "vol_6m_daily": 0.0137,
+   "price": 94.2
   },
   {
    "ticker": "UNP",
-   "rank": 13,
-   "score": 0.64,
-   "momentum_12_1": 0.2954,
-   "ret_1m": -0.0102,
-   "vol_6m_daily": 0.0136,
-   "price": 293.47
+   "rank": 11,
+   "score": 0.632,
+   "momentum_12_1": 0.2944,
+   "ret_1m": -0.0217,
+   "vol_6m_daily": 0.0135,
+   "price": 291.18
   },
   {
-   "ticker": "MO",
+   "ticker": "PFE",
+   "rank": 12,
+   "score": 0.619,
+   "momentum_12_1": 0.2202,
+   "ret_1m": -0.0714,
+   "vol_6m_daily": 0.014,
+   "price": 26.55
+  },
+  {
+   "ticker": "AAPL",
+   "rank": 13,
+   "score": 0.605,
+   "momentum_12_1": 0.2976,
+   "ret_1m": -0.0396,
+   "vol_6m_daily": 0.0158,
+   "price": 339.98
+  },
+  {
+   "ticker": "AMGN",
    "rank": 14,
-   "score": 0.622,
-   "momentum_12_1": 0.3996,
-   "ret_1m": 0.0263,
-   "vol_6m_daily": 0.0168,
-   "price": 77.78
+   "score": 0.604,
+   "momentum_12_1": 0.4526,
+   "ret_1m": 0.0137,
+   "vol_6m_daily": 0.0194,
+   "price": 472.89
   },
   {
    "ticker": "XOM",
    "rank": 15,
-   "score": 0.616,
-   "momentum_12_1": 0.3804,
-   "ret_1m": 0.0166,
+   "score": 0.595,
+   "momentum_12_1": 0.3754,
+   "ret_1m": 0.0019,
    "vol_6m_daily": 0.0167,
-   "price": 162.84
+   "price": 161.81
   },
   {
-   "ticker": "PFE",
+   "ticker": "TXN",
    "rank": 16,
-   "score": 0.614,
-   "momentum_12_1": 0.2128,
-   "ret_1m": -0.0649,
-   "vol_6m_daily": 0.014,
-   "price": 26.67
+   "score": 0.581,
+   "momentum_12_1": 0.6543,
+   "ret_1m": 0.0093,
+   "vol_6m_daily": 0.0302,
+   "price": 287.08
   },
   {
-   "ticker": "CB",
+   "ticker": "SBUX",
    "rank": 17,
-   "score": 0.614,
-   "momentum_12_1": 0.2266,
-   "ret_1m": -0.0391,
-   "vol_6m_daily": 0.0129,
-   "price": 365.1
+   "score": 0.567,
+   "momentum_12_1": 0.3077,
+   "ret_1m": -0.0173,
+   "vol_6m_daily": 0.0157,
+   "price": 107.37
   },
   {
    "ticker": "ABBV",
    "rank": 18,
-   "score": 0.599,
-   "momentum_12_1": 0.3071,
-   "ret_1m": 0.0108,
+   "score": 0.559,
+   "momentum_12_1": 0.2988,
+   "ret_1m": 0.0031,
    "vol_6m_daily": 0.0139,
-   "price": 295.04
+   "price": 291.99
   },
   {
-   "ticker": "SBUX",
+   "ticker": "MO",
    "rank": 19,
-   "score": 0.59,
-   "momentum_12_1": 0.3097,
-   "ret_1m": -0.009,
-   "vol_6m_daily": 0.0157,
-   "price": 107.82
+   "score": 0.555,
+   "momentum_12_1": 0.3907,
+   "ret_1m": 0.0256,
+   "vol_6m_daily": 0.0168,
+   "price": 77.26
   },
   {
-   "ticker": "TXN",
+   "ticker": "CB",
    "rank": 20,
-   "score": 0.538,
-   "momentum_12_1": 0.6282,
-   "ret_1m": 0.036,
-   "vol_6m_daily": 0.0302,
-   "price": 292.01
-  },
-  {
-   "ticker": "DUK",
-   "rank": 21,
-   "score": 0.533,
-   "momentum_12_1": 0.165,
-   "ret_1m": -0.0227,
-   "vol_6m_daily": 0.011,
-   "price": 128.91
+   "score": 0.547,
+   "momentum_12_1": 0.2106,
+   "ret_1m": -0.0318,
+   "vol_6m_daily": 0.0126,
+   "price": 364.23
   },
   {
    "ticker": "MRK",
-   "rank": 22,
-   "score": 0.519,
-   "momentum_12_1": 0.3508,
-   "ret_1m": -0.0167,
-   "vol_6m_daily": 0.0204,
-   "price": 138.08
+   "rank": 21,
+   "score": 0.529,
+   "momentum_12_1": 0.3609,
+   "ret_1m": -0.0287,
+   "vol_6m_daily": 0.0202,
+   "price": 137.2
   },
   {
    "ticker": "LLY",
-   "rank": 23,
-   "score": 0.519,
-   "momentum_12_1": 0.2997,
-   "ret_1m": -0.0302,
+   "rank": 22,
+   "score": 0.507,
+   "momentum_12_1": 0.3004,
+   "ret_1m": -0.0395,
    "vol_6m_daily": 0.0187,
-   "price": 1350.39
+   "price": 1339.25
   },
   {
    "ticker": "PG",
-   "rank": 24,
-   "score": 0.515,
-   "momentum_12_1": 0.2289,
-   "ret_1m": 0.0142,
+   "rank": 23,
+   "score": 0.501,
+   "momentum_12_1": 0.2311,
+   "ret_1m": 0.0051,
    "vol_6m_daily": 0.0121,
-   "price": 175.31
+   "price": 173.85
   },
   {
-   "ticker": "WMT",
+   "ticker": "DUK",
+   "rank": 24,
+   "score": 0.48,
+   "momentum_12_1": 0.1526,
+   "ret_1m": -0.0221,
+   "vol_6m_daily": 0.011,
+   "price": 127.99
+  },
+  {
+   "ticker": "BMY",
    "rank": 25,
-   "score": 0.511,
-   "momentum_12_1": 0.199,
-   "ret_1m": -0.0621,
-   "vol_6m_daily": 0.0161,
-   "price": 124.61
+   "score": 0.461,
+   "momentum_12_1": 0.1997,
+   "ret_1m": -0.0983,
+   "vol_6m_daily": 0.0196,
+   "price": 56.04
   }
  ],
  "method": "0.5*z(mom 12-1) + 0.3*z(low 6m vol) + 0.2*z(1m reversal); top 10 equal weight, weekly rebalance, 5 bps/side, paper only"
